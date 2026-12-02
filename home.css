@@ -26,7 +26,7 @@ p{margin:0}
 .lead{font-size:19px;color:var(--paper);max-width:560px}
 .dim{color:var(--dim)}
 .hero{padding:72px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;align-items:center}
 .hero .txt{display:flex;flex-direction:column;gap:22px}
 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .off{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--bright)}
@@ -41,10 +41,11 @@ p{margin:0}
 .dev img{display:block;width:100%;height:100%;object-fit:cover}
 .dev{position:relative;z-index:2;margin:0;display:flex;align-items:flex-end;justify-content:flex-end}
 .lap{flex:none;display:flex;flex-direction:column;align-items:center}
-.lap .scr{width:384px;height:240px;background:var(--page);border:8px solid #0b0c0e;border-bottom-width:10px;border-radius:12px 12px 0 0;padding:0;box-sizing:content-box;display:flex;flex-direction:column;gap:5px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.lap .base{width:452px;height:11px;background:linear-gradient(#5a616a,#2c3035);border-radius:2px 2px 12px 12px;position:relative}
+.lap .scr{width:352px;height:220px;background:var(--page);border:8px solid #0b0c0e;border-bottom-width:10px;border-radius:12px 12px 0 0;padding:0;box-sizing:content-box;display:flex;flex-direction:column;gap:5px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.lap .base{width:416px;height:11px;background:linear-gradient(#5a616a,#2c3035);border-radius:2px 2px 12px 12px;position:relative}
 .lap .base:after{content:"";position:absolute;left:50%;top:0;width:60px;height:4px;margin-left:-30px;background:#22262a;border-radius:0 0 6px 6px}
-.pad{flex:none;box-sizing:content-box;width:286px;height:199px;background:var(--page);border:9px solid #0b0c0e;border-radius:16px;margin:0 0 -10px -120px;position:relative;z-index:3;padding:0;display:flex;flex-direction:column;gap:6px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.fon{flex:none;box-sizing:content-box;width:84px;height:182px;background:#000;border:6px solid #0b0c0e;border-radius:16px;margin:0 0 -22px -44px;position:relative;z-index:4;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.pad{flex:none;box-sizing:content-box;width:262px;height:182px;background:var(--page);border:9px solid #0b0c0e;border-radius:16px;margin:0 0 -10px -112px;position:relative;z-index:3;padding:0;display:flex;flex-direction:column;gap:6px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
 .dev .r{height:22px;flex:none;background:var(--row);border-radius:2px;display:flex;align-items:center;gap:8px;padding:0 8px;font:600 9.5px "JetBrains Mono",monospace;color:var(--bright)}
 .dev .r span:last-child{margin-left:auto}
 .dev .r .chip{width:44px;height:14px;font-size:7.5px}
@@ -74,6 +75,7 @@ p{margin:0}
 .app p{font-size:14.5px;color:var(--dim)}
 .app .t{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
 .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.steps.s3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
 .step{padding:22px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px;background:var(--card)}
 .step:last-child{border-right:0}
 .step b{font:600 13px "JetBrains Mono",monospace;color:var(--dim)}
@@ -136,7 +138,7 @@ a:focus-visible{outline:2px solid #e9ecef;outline-offset:3px}
 .wrap{padding:0 16px}h1{font-size:38px;letter-spacing:-.5px}h2{font-size:27px}.band,.cta{padding:44px 0}.hero{padding:36px 0 44px}
 .nav .wrap{gap:14px}.nav a:not(.btn):not(.brand){display:none}.nav .brand small{display:none}
 .dev{zoom:.56}
-.steps,.grid5,.who,.two,.sec4{grid-template-columns:1fr}.step{border-right:0}.step:last-child{border-bottom:0}
+.steps,.steps.s3,.grid5,.who,.two,.sec4{grid-template-columns:1fr}.step{border-right:0}.step:last-child{border-bottom:0}
 .feat{grid-template-columns:1fr;gap:20px;padding:24px 0}.feat.flip .pic{order:0}
 .cmp th,.cmp td{padding:10px 8px;font-size:14px}.cmp td:first-child{width:22%}
 .lead{font-size:17px}
