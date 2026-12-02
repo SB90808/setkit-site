@@ -142,3 +142,33 @@ a:focus-visible{outline:2px solid #e9ecef;outline-offset:3px}
 .lead{font-size:17px}
 }
 @media (max-width:420px){.dev{zoom:.5}.phone{width:128px}.pic{padding:12px}}
+
+/* the other pages: SetKit, About, Contact, not found */
+.sub .hero{padding:64px 0 64px}
+.sub .hero .wrap{display:block}
+.sub .hero h1{margin-top:14px;max-width:18ch}
+.sub .hero .lead{margin-top:20px;max-width:62ch;color:#c9ced4}
+.sub p.eyebrow{margin:0}
+.sub .band h2{font-size:28px;margin-bottom:18px}
+.sub .wrap.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px}
+.sub .prose{max-width:68ch}
+.sub .prose p{color:#c9ced4;margin:0 0 16px}
+.sub .prose strong{color:var(--bright)}
+.sub .rows{border-top:1px solid var(--line)}
+.sub .rows>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.sub .rows h3 span{display:block;font:400 12px "JetBrains Mono",monospace;color:var(--dim);margin-bottom:2px}
+.sub .rows p{color:#c9ced4;max-width:68ch}
+.sub dl.facts{margin:0;display:grid;grid-template-columns:200px minmax(0,1fr);border-top:1px solid var(--line)}
+.sub dl.facts dt,.sub dl.facts dd{margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.sub dl.facts dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--dim);padding-top:17px}
+.sub .big-mail{font:700 clamp(22px,3.4vw,34px) "JetBrains Mono",monospace;color:var(--bright);text-decoration:none;border-bottom:2px solid var(--line3)}
+.sub .big-mail:hover{border-color:#e9ecef}
+.sub .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.sub .actions .btn{background:#e9ecef;color:#1d2024;border-color:#e9ecef}
+.nav a[aria-current="page"]{color:var(--bright)}
+@media (max-width:820px){
+.sub .hero{padding:36px 0 44px}
+.sub .wrap.two{grid-template-columns:1fr;gap:8px}
+.sub .rows>div{grid-template-columns:1fr;gap:6px}
+.sub dl.facts{grid-template-columns:1fr}.sub dl.facts dt{border-bottom:0;padding-bottom:0}.sub dl.facts dd{padding-top:4px}
+}
