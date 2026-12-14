@@ -175,3 +175,7 @@ a:focus-visible{outline:2px solid #e9ecef;outline-offset:3px}
 .sub .rows>div{grid-template-columns:1fr;gap:6px}
 .sub dl.facts{grid-template-columns:1fr}.sub dl.facts dt{border-bottom:0;padding-bottom:0}.sub dl.facts dd{padding-top:4px}
 }
+/* tap targets at 24 px or more (14 Dec 2026, the site's audit): the menu's links and the email link in Contact's details, padded,
+   their place on the page unchanged */
+.nav a:not(.btn):not(.brand){padding:2px 0}
+.sub dd a{padding:3px 0}
